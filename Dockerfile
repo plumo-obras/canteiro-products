@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Produtos e preços da construção (Plumo). Contexto de build = raiz deste repositório.
 # Imagens travadas pelo digest do índice multi-arquitetura; o Dependabot sobe tag e digest juntos.
-FROM ghcr.io/astral-sh/uv:0.13@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490 AS uv
+FROM ghcr.io/astral-sh/uv:0.14@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f AS uv
 FROM python:3.11-slim@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 UV_NO_CACHE=1 UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy \
     PATH=/srv/.venv/bin:$PATH \
